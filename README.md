@@ -1,169 +1,149 @@
-<div align="center">
+# Dnload
 
-<img width="" src="fastlane/metadata/android/en-US/images/icon.png"  width=160 height=160  align="center">
+A minimal, native Android video and audio downloader.
 
-# Seal
+**Paste link → Fetch → Choose format → Rename (optional) → Download.**
 
-### Video/Audio Downloader for Android
+Dnload is a clean, simplified fork of [Seal](https://github.com/JunkFood02/Seal). It keeps Seal's proven download engine and replaces the interface with a calm, focused design in light and pure AMOLED dark themes.
 
+> Dnload is not affiliated with or endorsed by the Seal project or its authors.
 
-English
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-zh_Hans.md">简体中文</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-zh_Hant.md">繁體中文</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-ar.md">العربية</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-pt.md">Portuguese</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-ua.md">Українська</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-th.md">ภาษาไทย</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-fa.md">فارسی</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-it.md">Italiano</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-az.md">Azərbaycanca</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-ru.md">Русский</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-sr.md">Српски</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-ja.md">日本語</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-id.md">Indonesia</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-hi.md">हिंदी</a>
-&nbsp;&nbsp;| &nbsp;&nbsp;
-<a href="https://github.com/JunkFood02/Seal/blob/main/translations/README-bn.md">বাংলা</a>
+---
 
+## Screenshots
 
+_Add screenshots here (light theme, dark theme, fetch result, history)._
 
-[![F-Droid](https://img.shields.io/f-droid/v/com.junkfood.seal?color=b4eb12&label=F-Droid&logo=fdroid&logoColor=1f78d2)](https://f-droid.org/en/packages/com.junkfood.seal)
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/JunkFood02/Seal?color=black&label=Stable&logo=github)](https://github.com/JunkFood02/Seal/releases/latest/)
-[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/JunkFood02/Seal?include_prereleases&label=Preview&logo=Github)](https://github.com/JunkFood02/Seal/releases/)
-[![Keep a Changelog](https://img.shields.io/badge/Changelog-lightgray?style=flat&color=gray&logo=keep-a-changelog)](https://github.com/JunkFood02/Seal/blob/main/CHANGELOG.md)
-[![GitHub all releases](https://img.shields.io/github/downloads/JunkFood02/Seal/total?label=Downloads&logo=github)](https://github.com/JunkFood02/Seal/releases/)
-[![GitHub Repo stars](https://img.shields.io/github/stars/JunkFood02/Seal?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIC05NjAgOTYwIDk2MCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxwYXRoIGQ9Im0zNTQtMjQ3IDEyNi03NiAxMjYgNzctMzMtMTQ0IDExMS05Ni0xNDYtMTMtNTgtMTM2LTU4IDEzNS0xNDYgMTMgMTExIDk3LTMzIDE0M1pNMjMzLTgwbDY1LTI4MUw4MC01NTBsMjg4LTI1IDExMi0yNjUgMTEyIDI2NSAyODggMjUtMjE4IDE4OSA2NSAyODEtMjQ3LTE0OUwyMzMtODBabTI0Ny0zNTBaIiBzdHlsZT0iZmlsbDogcmdiKDI0NSwgMjI3LCA2Nik7Ii8%2BCjwvc3ZnPg%3D%3D&color=%23f8e444)](https://github.com/JunkFood02/Seal/stargazers)
-[![Supported-Sites](https://img.shields.io/badge/Sites-9cf?style=flat&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyBoZWlnaHQ9IjI0cHgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0cHgiIGZpbGw9IiNGRkZGRkYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPHBhdGggZD0iTTAgMGgyNHYyNEgwVjB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTExLjk5IDJDNi40NyAyIDIgNi40OCAyIDEyczQuNDcgMTAgOS45OSAxMEMxNy41MiAyMiAyMiAxNy41MiAyMiAxMlMxNy41MiAyIDExLjk5IDJ6bTYuOTMgNmgtMi45NWMtLjMyLTEuMjUtLjc4LTIuNDUtMS4zOC0zLjU2IDEuODQuNjMgMy4zNyAxLjkxIDQuMzMgMy41NnpNMTIgNC4wNGMuODMgMS4yIDEuNDggMi41MyAxLjkxIDMuOTZoLTMuODJjLjQzLTEuNDMgMS4wOC0yLjc2IDEuOTEtMy45NnpNNC4yNiAxNEM0LjEgMTMuMzYgNCAxMi42OSA0IDEycy4xLTEuMzYuMjYtMmgzLjM4Yy0uMDguNjYtLjE0IDEuMzItLjE0IDJzLjA2IDEuMzQuMTQgMkg0LjI2em0uODIgMmgyLjk1Yy4zMiAxLjI1Ljc4IDIuNDUgMS4zOCAzLjU2LTEuODQtLjYzLTMuMzctMS45LTQuMzMtMy41NnptMi45NS04SDUuMDhjLjk2LTEuNjYgMi40OS0yLjkzIDQuMzMtMy41NkM4LjgxIDUuNTUgOC4zNSA2Ljc1IDguMDMgOHpNMTIgMTkuOTZjLS44My0xLjItMS40OC0yLjUzLTEuOTEtMy45NmgzLjgyYy0uNDMgMS40My0xLjA4IDIuNzYtMS45MSAzLjk2ek0xNC4zNCAxNEg5LjY2Yy0uMDktLjY2LS4xNi0xLjMyLS4xNi0ycy4wNy0xLjM1LjE2LTJoNC42OGMuMDkuNjUuMTYgMS4zMi4xNiAycy0uMDcgMS4zNC0uMTYgMnptLjI1IDUuNTZjLjYtMS4xMSAxLjA2LTIuMzEgMS4zOC0zLjU2aDIuOTVjLS45NiAxLjY1LTIuNDkgMi45My00LjMzIDMuNTZ6TTE2LjM2IDE0Yy4wOC0uNjYuMTQtMS4zMi4xNC0ycy0uMDYtMS4zNC0uMTQtMmgzLjM4Yy4xNi42NC4yNiAxLjMxLjI2IDJzLS4xIDEuMzYtLjI2IDJoLTMuMzh6IiBzdHlsZT0iZmlsbDogcmdiKDE2MiwgMTk4LCAyMzQpOyIvPgo8L3N2Zz4=&label=Supported)](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md)
-[![Telegram Channel](https://img.shields.io/badge/Telegram-Seal-blue?style=flat&logo=telegram)](https://t.me/seal_app)
-[![Matrix](https://img.shields.io/matrix/seal-space%3Amatrix.org?server_fqdn=matrix.org&style=flat&logo=element&label=Matrix&color=%230DBD8B)
-](https://matrix.to/#/#seal-space:matrix.org)
+---
 
+## Features
 
-</div>
+### Simple flow
+- Paste a link, tap **Fetch**, pick your options, tap **Download**.
+- No accounts, feeds, recommendations, built-in browser, ads or analytics.
+- Share a link from any app straight into Dnload (it never fetches or downloads automatically).
 
+### Link input
+- Borderless link field with a tap-only **Paste** button and a clear **×** control.
+- Accepts a pasted URL or shared text containing one clear link.
+- Asks for a single link if multiple different URLs are detected.
+- Preserves meaningful URL parameters.
+- Duplicate fetches are prevented, and late responses never overwrite a newer link's result.
 
-## 📱 Screenshots
+### Fetch result
+- Thumbnail, title, duration and source domain.
+- **Video / Audio only** toggle.
+- Quality and format selectors built from the media's real available streams. Unavailable options are never shown.
+- Optional custom file name field.
+- "No audio track" notice when the source has no audio.
+- Playlist links open an item-selection sheet instead of silently downloading everything.
 
-<div align="center">
-<div>
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/8.jpg" width="30%" />
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/9.jpg" width="30%" />
-</div>
-</div>
+### Video and audio
+- **Video:** best available quality by default, with MP4 preferred when compatible. Other supported containers such as MKV and WebM are offered when the streams allow it.
+- Separate video and audio streams are downloaded and merged automatically.
+- **Audio only:** native audio stream when one exists, otherwise audio is extracted. Output formats such as MP3 and M4A (and others like Opus, FLAC or WAV where supported).
+- Prefers remuxing over re-encoding to preserve quality.
 
-<br>
+### Smart file naming
+- Full Unicode support, including Nepali and other Devanagari text.
+- Unsafe characters and path separators are removed automatically.
+- File extension is managed for you.
+- Existing files are never overwritten. A suffix such as `name (1).mp4` is added instead.
 
-## 📖 Features
+### Background downloads
+- Downloads keep running when you clear the link, fetch another video, switch apps or lock the screen.
+- Queue several downloads, with conservative concurrency (up to 2 at a time).
+- Active downloads panel with progress, state and a Cancel button.
+- Honest stages: Queued, Downloading, Merging, Converting, Saving, Complete, Failed.
+- Interrupted jobs are marked as such and can be retried.
+- Temporary files from cancelled downloads are cleaned up.
 
-- Download videos and audio files from video platforms supported by [yt-dlp](https://github.com/yt-dlp/yt-dlp) (formerly youtube-dl).
+### Notifications
+- Native progress notifications with a Cancel action.
+- Completion notification that opens the downloaded file.
+- Failure notification with a short, readable error.
+- Notification permission is optional. If denied, in-app progress still works.
 
-- Embed metadata and video thumbnail into extracted audio files supported by [mutagen](https://github.com/quodlibet/mutagen).
+### Reliable error handling
+- Automatic retries for temporary failures (up to four attempts in total, with increasing delays).
+- Expired media links are re-extracted when appropriate.
+- Clear, distinct messages for: invalid link, unsupported link, unavailable or deleted media, private or sign-in-required content, network failure, temporary platform failure, and storage or permission problems.
+- No sensitive tokens, cookies or signed URLs are shown in errors.
 
-- Download all videos in the playlist with one click.
+### Download folder
+- Choose your own folder with Android's system folder picker (Storage Access Framework).
+- Permission is persisted across launches.
+- No broad "all files" access required.
+- If the folder is later revoked or removed, Dnload asks you to choose a new one and never saves somewhere else silently.
 
-- Use embedded [aria2c](https://github.com/aria2/aria2) as external downloader for all your downloads.
+### History
+- Most recent first, with type, format, date, size and status.
+- Tap to open completed files.
+- Retry failed or interrupted downloads.
+- Remove entries from history without deleting the downloaded file.
+- Shows "File unavailable" if a file was moved or deleted.
 
-- Embed subtitles into the downloaded videos.
+### Themes and design
+- **Dark** (pure AMOLED black), **System** (default) and **Light**.
+- Circular theme button with a small floating menu.
+- Subtle frosted-glass surfaces, rounded cards and smooth, restrained animations.
+- Reduced-motion settings are respected.
+- Designed for tall portrait phones (built around a 6.7-inch 1080×2340 display) using responsive dp sizing.
 
-- Execute custom yt-dlp commands with templates.
+### Minimal menu
+- Downloads
+- History
+- Download folder
+- Open-source licences
 
-- Manage in-app downloads and custom command templates.
+---
 
-- Easy to use and user-friendly.
+## Built with
 
-- [Material Design 3](https://m3.material.io/) style UI, with dynamic color theme.
+Dnload keeps Seal's existing native engine and stack:
 
-- MAD: UI and logic written with pure Kotlin. Single activity, no fragments, only composable destinations.
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) for media extraction
+- [youtubedl-android](https://github.com/yausername/youtubedl-android) for running yt-dlp on Android
+- [FFmpeg](https://ffmpeg.org/) for merging and conversion
+- [aria2](https://aria2.github.io/) for downloading
+- Kotlin and Jetpack Compose (Material 3)
 
+Supported sites depend on the bundled yt-dlp version. Not every link from every platform is guaranteed to work.
 
+---
 
-## ⬇️ Download
+## Building
 
-For most devices, it is recommended to install the **arm64-v8a** version of the apks
+1. Clone the repository.
+2. Open it in Android Studio.
+3. Let Gradle sync, then build and run on a device or emulator.
 
-- Download the latest stable version from [GitHub releases](https://github.com/JunkFood02/Seal/releases/latest)
-  - Install the [pre-release](https://github.com/JunkFood02/Seal/releases/) versions to help us test out new features & changes
+Or from the command line:
 
-- Stable releases are also available on [F-Droid](https://f-droid.org/packages/com.junkfood.seal/)
+```bash
+./gradlew assembleDebug
+```
 
-<!-- [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-     alt="Get it on F-Droid"
-     height="70">](https://f-droid.org/packages/com.junkfood.seal/) -->
+The debug APK will be in `app/build/outputs/apk/debug/`.
 
-## 💬 Contact
+---
 
-Join our [Telegram Channel](https://t.me/seal_app) or [Matrix Space](https://matrix.to/#/#seal-space:matrix.org) for discussion, announcements, and releases!
+## Credits and acknowledgements
 
-## 💖 Sponsors
+Dnload was created with the help of **[Seal](https://github.com/JunkFood02/Seal)** by JunkFood02 and contributors. Its download engine, architecture and open-source foundation made this project possible. Many thanks to the Seal developers.
 
-<p><!-- sponsors --><a href="https://github.com/Opposum102"><img src="https:&#x2F;&#x2F;github.com&#x2F;Opposum102.png" width="60px" alt="User avatar: " /></a><!-- sponsors --></p>
+Thanks also to the yt-dlp, youtubedl-android, FFmpeg and aria2 projects, and to the AndroidX, Jetpack Compose, Koin, Coil, OkHttp and MMKV libraries. Full attribution is available in the app under **Open-source licences**.
 
+---
 
-Seal will be always free and open source for everyone. If you like it, please consider [sponsoring me](https://github.com/sponsors/JunkFood02)!
+## Licence
 
-## 🤝 Contributing
+Dnload is a modified version of Seal and is released under the **GNU General Public License v3.0 (GPL-3.0)**, the same licence as the original project. Original copyright and licence notices are preserved. See the [LICENSE](LICENSE) file for details.
 
-Contributions are welcome!
+If you distribute this app or a modified version, you must also provide the source code under the same licence.
 
-You can help translate Seal on [Hosted Weblate](https://hosted.weblate.org/projects/seal/).
-	
-[![Translate status](https://hosted.weblate.org/widgets/seal/-/strings/multi-auto.svg)](https://hosted.weblate.org/engage/seal/)
-	
->[!Note]
->
->For submitting bug reports, feature requests, questions, or any other ideas to improve, please read [CONTRIBUTING.md](https://github.com/JunkFood02/Seal/blob/main/CONTRIBUTING.md) for instructions and guidelines first.
+---
 
-## ⭐️ Star History
+## Disclaimer
 
-[![Star History Chart](https://api.star-history.com/svg?repos=JunkFood02/Seal&type=Timeline)](https://star-history.com/#JunkFood02/Seal&Timeline)
-
-
-## 🧱 Credits
-
-Seal is a simple GUI of [yt-dlp](https://github.com/yt-dlp/yt-dlp), based on [youtubedl-android](https://github.com/yausername/youtubedl-android)
-
-Some of the UI designs and codes are borrowed from [Read You](https://github.com/Ashinch/ReadYou) and [Music You](https://github.com/Kyant0/MusicYou)
-
-[dvd](https://github.com/yausername/dvd)
-
-[Material color utilities](https://github.com/material-foundation/material-color-utilities)
-
-[Monet](https://github.com/Kyant0/Monet)
-
-## 📃 License
-
-[![GitHub](https://img.shields.io/github/license/JunkFood02/Seal?style=for-the-badge)](https://github.com/JunkFood02/Seal/blob/main/LICENSE)
-
->[!Warning]
->
->Except for the source code licensed under the GPLv3 license,
->all other parties are prohibited from using Seal's name as a downloader app,
->and the same is true for Seal's derivatives.
->Derivatives include but are not limited to forks and unofficial builds.
-
-<div align="right">
-<table><td>
-<a href="#start-of-content">👆 Scroll to top</a>
-</td></table>
-</div>
+Dnload is intended for downloading content you own, have permission to download, or that is available under terms permitting it. You are responsible for complying with the terms of service of the sites you use and with the copyright laws of your country. Dnload does not bypass DRM or access controls.
