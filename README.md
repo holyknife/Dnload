@@ -11,10 +11,12 @@ Dnload is a clean, simplified fork of [Seal](https://github.com/JunkFood02/Seal)
 ---
 
 ## Screenshots
-
-_Add screenshots here (light theme, dark theme, fetch result, history)._
-
----
+<p align="center">
+  <img src="images/light.jpg" width="200" />
+  <img src="images/dark.jpg" width="200" />
+  <img src="images/fetch.jpg" width="200" />
+  <img src="images/history.jpg" width="200" />
+</p>
 
 ## Features
 
