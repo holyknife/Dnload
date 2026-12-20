@@ -9,7 +9,7 @@ Dnload is a clean, simplified fork of [Seal](https://github.com/JunkFood02/Seal)
 > Dnload is not affiliated with or endorsed by the Seal project or its authors.
 
 ---
-
+[![Download](https://img.shields.io/github/v/release/holyknife/Dnload-?label=Download&style=for-the-badge)](https://github.com/holyknife/Dnload-/releases/latest)
 ## Screenshots
 <p align="center">
   <img src="images/light.jpg" width="200" />
@@ -113,7 +113,12 @@ Dnload keeps Seal's existing native engine and stack:
 Supported sites depend on the bundled yt-dlp version. Not every link from every platform is guaranteed to work.
 
 ---
+## Installation
 
+1. Open the [Releases](https://github.com/holyknife/Dnload-/releases/latest) page.
+2. Download `Dnload-vX.X.apk`.
+3. Open the file on your Android phone and allow "Install unknown apps" if asked.
+4. If Play Protect warns you, choose **Install anyway**.
 ## Building
 
 1. Clone the repository.
