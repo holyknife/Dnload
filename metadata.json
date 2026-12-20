@@ -1,0 +1,6 @@
+{
+  "name": "Dnload",
+  "description": "Minimal native Android video and audio downloader powered by yt-dlp, FFmpeg, and aria2c.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
